@@ -1,0 +1,35 @@
+{
+  "themeKey": "acme-insurance",
+  "tenantName": "Acme Insurance Co.",
+  "domain": "acme-insurance.example.com",
+  "logoUrl": "https://cdn.example.com/acme/logo.svg",
+  "faviconUrl": "https://cdn.example.com/acme/favicon.ico",
+  "colors": {
+    "primary": "#7C2D12",
+    "primaryContrast": "#FFFFFF",
+    "secondary": "#059669",
+    "background": "#FFFFFF",
+    "surface": "#FFF7ED",
+    "text": "#1C1917",
+    "muted": "#78716C",
+    "success": "#16A34A",
+    "danger": "#B91C1C"
+  },
+  "fonts": {
+    "heading": "'Merriweather', serif",
+    "body": "'Source Sans Pro', sans-serif"
+  },
+  "copy": {
+    "tagline": "Protecting what matters, since day one.",
+    "ctaBuy": "Buy Now"
+  },
+  "features": {
+    "travelInsurance": false,
+    "healthInsurance": true,
+    "motorInsurance": true
+  },
+  "seo": {
+    "defaultTitle": "Acme Insurance — Health & Motor Cover",
+    "defaultDescription": "Acme Insurance: fast, affordable health and motor insurance."
+  }
+}

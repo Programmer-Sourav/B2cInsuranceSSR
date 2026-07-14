@@ -1,0 +1,41 @@
+/* Base styles read tenant colors from CSS variables injected per-request
+   in the root layout (see app/layout.jsx). Components never hardcode a
+   tenant's hex values, so a new theme.json is enough to reskin the app. */
+
+:root {
+  --brisk-radius: 8px;
+}
+
+body {
+  background: var(--brisk-color-background);
+  color: var(--brisk-color-text);
+  font-family: var(--brisk-font-body, system-ui, sans-serif);
+  margin: 0;
+}
+
+h1, h2, h3 { font-family: var(--brisk-font-heading, system-ui, sans-serif); }
+
+.brisk-header { background: var(--brisk-color-primary); color: var(--brisk-color-primaryContrast); padding: 1rem 1.5rem; }
+.brisk-header nav { display: flex; align-items: center; justify-content: space-between; }
+.brisk-header ul { display: flex; gap: 1.25rem; list-style: none; margin: 0; padding: 0; }
+.brisk-header a { color: inherit; text-decoration: none; }
+.brisk-logo img { height: 32px; }
+
+.brisk-layout { display: flex; gap: 2rem; padding: 2rem; max-width: 1100px; margin: 0 auto; }
+.brisk-main { flex: 1; }
+.brisk-sidebar { width: 280px; }
+
+.brisk-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1rem; }
+.brisk-card { border: 1px solid var(--brisk-color-surface); border-radius: var(--brisk-radius); padding: 1rem; background: var(--brisk-color-surface); }
+
+.brisk-btn { border: none; border-radius: var(--brisk-radius); padding: 0.6rem 1.2rem; cursor: pointer; font-weight: 600; }
+.brisk-btn--primary { background: var(--brisk-color-primary); color: var(--brisk-color-primaryContrast); }
+.brisk-btn--secondary { background: var(--brisk-color-secondary); color: #111; display: inline-block; }
+
+.brisk-price { font-weight: 700; font-size: 1.1rem; }
+.brisk-price small { font-weight: 400; color: var(--brisk-color-muted); }
+
+.brisk-field { display: flex; flex-direction: column; gap: 0.25rem; margin-bottom: 1rem; }
+.brisk-field-error { color: var(--brisk-color-danger); font-size: 0.85rem; margin: 0.25rem 0 1rem; }
+
+.brisk-footer { background: var(--brisk-color-surface); color: var(--brisk-color-muted); padding: 1.5rem; text-align: center; }

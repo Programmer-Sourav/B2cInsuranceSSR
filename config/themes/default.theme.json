@@ -1,0 +1,35 @@
+{
+  "themeKey": "default",
+  "tenantName": "Brisk Insurance",
+  "domain": "localhost",
+  "logoUrl": "https://cdn.example.com/default/logo.svg",
+  "faviconUrl": "https://cdn.example.com/default/favicon.ico",
+  "colors": {
+    "primary": "#1E3A8A",
+    "primaryContrast": "#FFFFFF",
+    "secondary": "#F59E0B",
+    "background": "#FFFFFF",
+    "surface": "#F7F8FA",
+    "text": "#111827",
+    "muted": "#6B7280",
+    "success": "#16A34A",
+    "danger": "#DC2626"
+  },
+  "fonts": {
+    "heading": "'Inter', sans-serif",
+    "body": "'Inter', sans-serif"
+  },
+  "copy": {
+    "tagline": "Insurance that just makes sense.",
+    "ctaBuy": "Get Covered"
+  },
+  "features": {
+    "travelInsurance": true,
+    "healthInsurance": true,
+    "motorInsurance": true
+  },
+  "seo": {
+    "defaultTitle": "Brisk Insurance — Compare & Buy Insurance Online",
+    "defaultDescription": "Compare and buy health, motor, life and travel insurance online in minutes."
+  }
+}
